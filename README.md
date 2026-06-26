@@ -1,6 +1,5 @@
 # 💫 About Me:
-Hello! I'm Angela<br>Currently working on Orbit, an AI-powered app that acts as your second brain which turns messy thoughts into organised tasks, reminders and ideas by simply texting yourself
-Comments, feedback and suggestions are most welcome!
+Hello! I'm building and learning 
 
 
 # 💻 Tech Stack:
